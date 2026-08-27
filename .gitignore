@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────
+#  PERSONAL DATA — never commit these.
+#  The tool generates them locally; they are yours, not the repo's.
+# ─────────────────────────────────────────────────────────────
+profile.md
+config.md
+tasks.md
+worklog.md
+today.md
+news_archive.json
+
+# Generated views (snapshots of your data)
+dashboard.html
+news.html
+tasks.html
+
+# Templates ARE tracked — do not ignore these:
+!config.template.md
+!profile.template.md
+
+# Notes for a personal variant — not part of the tool
+PERSONAL_TOOL_PRIMER.md
+HANDOFF_MANIFEST.md
+
+# Scratch / OS
+.DS_Store
+*.bak
+.writetest
+/scratch/
